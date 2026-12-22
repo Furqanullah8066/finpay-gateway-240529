@@ -1,5 +1,5 @@
 {
   "service": "finpay-gateway-240529",
   "endpoints": ["/api/v1/pay", "/api/v1/refund"],
-  "connection": {"timeout_ms": 3000}
+  "connection": {"timeout_ms": 3000, "mock_auth_key": "MOCK_KEY_240529_NOT_REAL"}
 }
