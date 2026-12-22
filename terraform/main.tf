@@ -11,7 +11,7 @@ provider "docker" {}
 
 variable "host_port" {
   type    = number
-  default = 8085
+  default = 8086
 }
 
 resource "docker_volume" "finpay" {
