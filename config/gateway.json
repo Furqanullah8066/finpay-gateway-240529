@@ -1,5 +1,4 @@
 {
-  "db_url": "postgres://finpay_admin:alj7nx5fe2vNYf75ggGI@db.finpay.internal:5432/payments",
   "service": "finpay-gateway-240529",
   "endpoints": ["/api/v1/pay", "/api/v1/refund"],
   "connection": {"timeout_ms": 8000, "mock_auth_key": "MOCK_KEY_240529_NOT_REAL"}
