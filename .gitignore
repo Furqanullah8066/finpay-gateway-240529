@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate*
+.scannerwork/
+*.zip
+screenshots/*.png
+screenshots/*.jpg
